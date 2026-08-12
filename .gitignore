@@ -1,0 +1,28 @@
+node_modules/
+.DS_Store
+.claude/
+
+# Next.js
+web/.next/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+
+# Server build
+server/dist/
+
+# Env files
+.env
+.env.local
+.env.*.local
+web/.env*
+server/.env
+server/.env.local
+server/.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Design export (source zip already tracked separately)
+_design_export/
